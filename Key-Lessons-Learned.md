@@ -1,0 +1,1 @@
+1. Don't use Stbl2 cells for plasmid transformation. Instead, use DH5a cells.
